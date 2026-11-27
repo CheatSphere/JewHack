@@ -18,6 +18,7 @@ Section:AddLabel("toggle"):AddToggle({ -- toggles need labels behind them, other
     Default = "None",
     Text = "keybind",
     SyncToggle = true, -- every keybind in jewhack uses this
+    ShowInKeybindList = true, -- self explanatory (default true)
     Mode = "Toggle",
     Flag = "keybind"
 })
